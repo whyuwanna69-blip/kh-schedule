@@ -1,153 +1,10 @@
 {
- "updatedAt": "2026-12-11T19:29:31.854255+08:00",
- "label": "cinemas auto-updated 11 Dec 2026 19:29 (Taipei)",
+ "updatedAt": "2026-12-12T19:48:01.757787+08:00",
+ "label": "cinemas auto-updated 12 Dec 2026 19:48 (Taipei)",
  "cinema": {
   "IN89": [
    {
     "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-11",
-    "times": [
-     "10:20",
-     "14:15",
-     "16:30",
-     "19:30",
-     "22:30"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "暴戾夜2",
-    "date": "2026-12-11",
-    "times": [
-     "10:00",
-     "14:00",
-     "18:00",
-     "22:20"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "戴帽子的貓",
-    "date": "2026-12-11",
-    "times": [
-     "18:35"
-    ],
-    "format": "English",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "歡迎光臨魔法秘境",
-    "date": "2026-12-11",
-    "times": [
-     "18:20"
-    ],
-    "format": "English",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "門當父不對之親家駕到",
-    "date": "2026-12-11",
-    "times": [
-     "10:10",
-     "17:30",
-     "23:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "神隱少女",
-    "date": "2026-12-11",
-    "times": [
-     "10:10",
-     "14:20",
-     "19:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "聖誕驚奇夜",
-    "date": "2026-12-11",
-    "times": [
-     "23:10"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "搶銀行先修班",
-    "date": "2026-12-11",
-    "times": [
-     "22:30"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "泥面人",
-    "date": "2026-12-11",
-    "times": [
-     "22:40"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "深淵之上",
-    "date": "2026-12-11",
-    "times": [
-     "17:15"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "屍蹤拼圖",
-    "date": "2026-12-11",
-    "times": [
-     "23:10"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
     "date": "2026-12-12",
     "times": [
      "10:20",
@@ -161,7 +18,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "暴戾夜2",
@@ -176,7 +33,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "戴帽子的貓",
@@ -188,7 +45,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "歡迎光臨魔法秘境",
@@ -200,7 +57,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "門當父不對之親家駕到",
@@ -214,7 +71,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "神隱少女",
@@ -229,7 +86,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "聖誕驚奇夜",
@@ -241,7 +98,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "搶銀行先修班",
@@ -253,7 +110,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "泥面人",
@@ -265,7 +122,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "深淵之上",
@@ -277,7 +134,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "屍蹤拼圖",
@@ -289,7 +146,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -435,12 +292,156 @@
      "atmovies"
     ],
     "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261213/"
+   },
+   {
+    "film": "飢餓遊戲：黎明收割",
+    "date": "2026-12-14",
+    "times": [
+     "10:20",
+     "13:20",
+     "16:20",
+     "19:20",
+     "20:30",
+     "22:20"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "暴戾夜2",
+    "date": "2026-12-14",
+    "times": [
+     "10:00",
+     "14:00",
+     "18:00",
+     "22:00"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "戴帽子的貓",
+    "date": "2026-12-14",
+    "times": [
+     "18:35"
+    ],
+    "format": "English",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "歡迎光臨魔法秘境",
+    "date": "2026-12-14",
+    "times": [
+     "18:20"
+    ],
+    "format": "English",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "門當父不對之親家駕到",
+    "date": "2026-12-14",
+    "times": [
+     "10:10",
+     "17:30",
+     "23:00"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "神隱少女",
+    "date": "2026-12-14",
+    "times": [
+     "10:15",
+     "14:30",
+     "19:10"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "聖誕驚奇夜",
+    "date": "2026-12-14",
+    "times": [
+     "23:10"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "搶銀行先修班",
+    "date": "2026-12-14",
+    "times": [
+     "23:00"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "泥面人",
+    "date": "2026-12-14",
+    "times": [
+     "23:10"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "深淵之上",
+    "date": "2026-12-14",
+    "times": [
+     "14:20"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
+   },
+   {
+    "film": "屍蹤拼圖",
+    "date": "2026-12-14",
+    "times": [
+     "23:00"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261214/"
    }
   ],
   "IN89P2": [
    {
     "film": "暴戾夜2",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "times": [
      "14:30",
      "21:20"
@@ -453,117 +454,6 @@
    },
    {
     "film": "戴帽子的貓",
-    "date": "2026-12-11",
-    "times": [
-     "21:00"
-    ],
-    "format": "English",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "門當父不對之親家駕到",
-    "date": "2026-12-11",
-    "times": [
-     "14:40"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "神隱少女",
-    "date": "2026-12-11",
-    "times": [
-     "12:20"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "歡迎光臨魔法秘境",
-    "date": "2026-12-11",
-    "times": [
-     "17:00"
-    ],
-    "format": "English",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-11",
-    "times": [
-     "15:10",
-     "21:10"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "我就是洛基",
-    "date": "2026-12-11",
-    "times": [
-     "16:40"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "袒裎相見",
-    "date": "2026-12-11",
-    "times": [
-     "14:40",
-     "20:40"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "窗外有藍天",
-    "date": "2026-12-11",
-    "times": [
-     "10:30"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "暴戾夜2",
-    "date": "2026-12-12",
-    "times": [
-     "14:30",
-     "21:20"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
-   },
-   {
-    "film": "戴帽子的貓",
     "date": "2026-12-12",
     "times": [
      "21:10"
@@ -572,7 +462,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "門當父不對之親家駕到",
@@ -584,7 +474,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "神隱少女",
@@ -596,7 +486,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "歡迎光臨魔法秘境",
@@ -608,7 +498,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -621,7 +511,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "我就是洛基",
@@ -633,7 +523,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "與達賴喇嘛談心：尋找幸福的智慧",
@@ -645,7 +535,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "袒裎相見",
@@ -658,7 +548,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "紙老虎",
@@ -670,7 +560,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "暴戾夜2",
@@ -782,200 +672,132 @@
      "atmovies"
     ],
     "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261213/"
-   }
-  ],
-  "VIESHOW": [
-   {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-11",
-    "times": [
-     "10:00",
-     "14:10",
-     "17:05",
-     "20:00",
-     "22:55"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "袒裎相見",
-    "date": "2026-12-11",
-    "times": [
-     "10:15",
-     "15:15",
-     "20:15"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "盧丹的惡魔",
-    "date": "2026-12-11",
-    "times": [
-     "10:05",
-     "21:50"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "暴戾夜2",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "times": [
-     "16:55",
-     "23:30"
+     "14:30",
+     "21:20"
     ],
     "format": "",
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
    },
    {
     "film": "戴帽子的貓",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "times": [
-     "14:30",
-     "19:00"
+     "21:00"
     ],
     "format": "English",
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "我就是洛基",
-    "date": "2026-12-11",
-    "times": [
-     "10:05"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "深淵之上",
-    "date": "2026-12-11",
-    "times": [
-     "10:15"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "歡迎光臨魔法秘境",
-    "date": "2026-12-11",
-    "times": [
-     "14:20",
-     "20:45"
-    ],
-    "format": "English",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
    },
    {
     "film": "門當父不對之親家駕到",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "times": [
-     "22:55"
+     "14:40"
     ],
     "format": "",
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
    },
    {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-11",
+    "film": "神隱少女",
+    "date": "2026-12-14",
     "times": [
-     "00:00",
-     "12:35"
+     "12:20"
     ],
-    "format": "IMAX",
+    "format": "",
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "奧德賽",
-    "date": "2026-12-11",
-    "times": [
-     "15:30"
-    ],
-    "format": "IMAX",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "後來，有個克里夫",
-    "date": "2026-12-11",
-    "times": [
-     "21:15"
-    ],
-    "format": "IMAX",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-11",
-    "times": [
-     "15:25"
-    ],
-    "format": "4DX",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
    },
    {
     "film": "歡迎光臨魔法秘境",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "times": [
-     "10:50"
+     "17:00"
     ],
-    "format": "English · 4DX · 3D",
+    "format": "English",
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "times": [
-     "13:00"
+     "15:10",
+     "21:10"
     ],
-    "format": "Gold Class",
+    "format": "",
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
    },
+   {
+    "film": "我就是洛基",
+    "date": "2026-12-14",
+    "times": [
+     "16:40"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
+   },
+   {
+    "film": "與達賴喇嘛談心：尋找幸福的智慧",
+    "date": "2026-12-14",
+    "times": [
+     "10:30"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
+   },
+   {
+    "film": "袒裎相見",
+    "date": "2026-12-14",
+    "times": [
+     "14:40",
+     "20:40"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
+   },
+   {
+    "film": "紙老虎",
+    "date": "2026-12-14",
+    "times": [
+     "10:30"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261214/"
+   }
+  ],
+  "VIESHOW": [
    {
     "film": "神隱少女",
     "date": "2026-12-12",
@@ -986,7 +808,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -1002,7 +824,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "袒裎相見",
@@ -1016,7 +838,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "盧丹的惡魔",
@@ -1029,7 +851,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "暴戾夜2",
@@ -1042,7 +864,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "戴帽子的貓",
@@ -1055,7 +877,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "我就是洛基",
@@ -1067,7 +889,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "深淵之上",
@@ -1079,7 +901,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "歡迎光臨魔法秘境",
@@ -1092,7 +914,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "門當父不對之親家駕到",
@@ -1104,7 +926,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -1117,7 +939,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "奧德賽",
@@ -1129,7 +951,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "後來，有個克里夫",
@@ -1141,7 +963,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -1153,7 +975,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -1166,7 +988,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "神隱少女",
@@ -1370,12 +1192,191 @@
      "atmovies"
     ],
     "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261213/"
+   },
+   {
+    "film": "飢餓遊戲：黎明收割",
+    "date": "2026-12-14",
+    "times": [
+     "10:00",
+     "14:10",
+     "17:05",
+     "20:00",
+     "22:55"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "袒裎相見",
+    "date": "2026-12-14",
+    "times": [
+     "10:15",
+     "15:15",
+     "20:15"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "盧丹的惡魔",
+    "date": "2026-12-14",
+    "times": [
+     "10:05",
+     "21:50"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "暴戾夜2",
+    "date": "2026-12-14",
+    "times": [
+     "16:55",
+     "23:30"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "戴帽子的貓",
+    "date": "2026-12-14",
+    "times": [
+     "14:30",
+     "19:00"
+    ],
+    "format": "English",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "我就是洛基",
+    "date": "2026-12-14",
+    "times": [
+     "10:05"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "深淵之上",
+    "date": "2026-12-14",
+    "times": [
+     "10:15"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "歡迎光臨魔法秘境",
+    "date": "2026-12-14",
+    "times": [
+     "14:20",
+     "20:45"
+    ],
+    "format": "English",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "門當父不對之親家駕到",
+    "date": "2026-12-14",
+    "times": [
+     "22:55"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "飢餓遊戲：黎明收割",
+    "date": "2026-12-14",
+    "times": [
+     "21:55"
+    ],
+    "format": "IMAX",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "奧德賽",
+    "date": "2026-12-14",
+    "times": [
+     "13:00"
+    ],
+    "format": "IMAX",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "後來，有個克里夫",
+    "date": "2026-12-14",
+    "times": [
+     "16:10"
+    ],
+    "format": "IMAX",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "飢餓遊戲：黎明收割",
+    "date": "2026-12-14",
+    "times": [
+     "15:25"
+    ],
+    "format": "4DX",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
+   },
+   {
+    "film": "飢餓遊戲：黎明收割",
+    "date": "2026-12-14",
+    "times": [
+     "13:00",
+     "21:45"
+    ],
+    "format": "Gold Class",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261214/"
    }
   ],
   "DREAM": [
    {
     "film": "暴戾夜2",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "times": [
      "11:00",
      "15:10",
@@ -1389,150 +1390,6 @@
    },
    {
     "film": "袒裎相見",
-    "date": "2026-12-11",
-    "times": [
-     "20:00",
-     "21:30"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "戴帽子的貓",
-    "date": "2026-12-11",
-    "times": [
-     "10:00",
-     "16:45"
-    ],
-    "format": "English",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "歡迎光臨魔法秘境",
-    "date": "2026-12-11",
-    "times": [
-     "17:45"
-    ],
-    "format": "English",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-11",
-    "times": [
-     "10:50",
-     "14:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-11",
-    "times": [
-     "10:00",
-     "16:00",
-     "19:00",
-     "22:00"
-    ],
-    "format": "ScreenX",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "深淵之上",
-    "date": "2026-12-11",
-    "times": [
-     "12:25",
-     "16:20"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "我就是洛基",
-    "date": "2026-12-11",
-    "times": [
-     "10:50",
-     "18:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "門當父不對之親家駕到",
-    "date": "2026-12-11",
-    "times": [
-     "15:50",
-     "23:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "神隱少女",
-    "date": "2026-12-11",
-    "times": [
-     "11:30",
-     "16:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "逃",
-    "date": "2026-12-11",
-    "times": [
-     "17:20"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "暴戾夜2",
-    "date": "2026-12-12",
-    "times": [
-     "11:00",
-     "15:10",
-     "19:20"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
-   },
-   {
-    "film": "袒裎相見",
     "date": "2026-12-12",
     "times": [
      "19:00",
@@ -1542,7 +1399,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "戴帽子的貓",
@@ -1556,7 +1413,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "歡迎光臨魔法秘境",
@@ -1568,7 +1425,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -1581,7 +1438,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -1596,7 +1453,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "深淵之上",
@@ -1609,7 +1466,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "我就是洛基",
@@ -1622,7 +1479,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "門當父不對之親家駕到",
@@ -1635,7 +1492,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "神隱少女",
@@ -1648,7 +1505,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "逃",
@@ -1660,7 +1517,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261212/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "暴戾夜2",
@@ -1805,6 +1662,151 @@
      "atmovies"
     ],
     "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261213/"
+   },
+   {
+    "film": "暴戾夜2",
+    "date": "2026-12-14",
+    "times": [
+     "11:00",
+     "15:10",
+     "19:20"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "袒裎相見",
+    "date": "2026-12-14",
+    "times": [
+     "19:00",
+     "21:30"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "戴帽子的貓",
+    "date": "2026-12-14",
+    "times": [
+     "10:00",
+     "16:45",
+     "22:20"
+    ],
+    "format": "English",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "歡迎光臨魔法秘境",
+    "date": "2026-12-14",
+    "times": [
+     "17:45"
+    ],
+    "format": "English",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "飢餓遊戲：黎明收割",
+    "date": "2026-12-14",
+    "times": [
+     "10:50",
+     "14:00"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "飢餓遊戲：黎明收割",
+    "date": "2026-12-14",
+    "times": [
+     "10:00",
+     "16:00",
+     "19:00",
+     "22:00"
+    ],
+    "format": "ScreenX",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "深淵之上",
+    "date": "2026-12-14",
+    "times": [
+     "12:25",
+     "16:20"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "我就是洛基",
+    "date": "2026-12-14",
+    "times": [
+     "10:50",
+     "18:00"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "門當父不對之親家駕到",
+    "date": "2026-12-14",
+    "times": [
+     "15:50",
+     "23:00"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "神隱少女",
+    "date": "2026-12-14",
+    "times": [
+     "11:30",
+     "16:00"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
+   },
+   {
+    "film": "逃",
+    "date": "2026-12-14",
+    "times": [
+     "17:20"
+    ],
+    "format": "",
+    "srcs": [
+     "atmovies"
+    ],
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261214/"
    }
   ]
  },
