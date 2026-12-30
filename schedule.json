@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-29T12:11:05.332053+08:00",
- "label": "cinemas auto-updated 29 Dec 2026 12:11 (Taipei)",
+ "updatedAt": "2026-12-30T10:33:58.955296+08:00",
+ "label": "cinemas auto-updated 30 Dec 2026 10:33 (Taipei)",
  "cinema": {
   "IN89": [
    {
     "film": "沙丘：第三部",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "times": [
      "11:00",
      "12:30",
@@ -26,7 +26,7 @@
    },
    {
     "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "times": [
      "10:10",
      "14:55",
@@ -40,7 +40,7 @@
    },
    {
     "film": "神隱少女",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "times": [
      "10:10",
      "18:30"
@@ -53,7 +53,7 @@
    },
    {
     "film": "暴戾夜2",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "times": [
      "23:10"
     ],
@@ -65,7 +65,7 @@
    },
    {
     "film": "毒境突圍",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "times": [
      "13:20"
     ],
@@ -74,125 +74,12 @@
      "atmovies"
     ],
     "source": "https://www.atmovies.com.tw/showtime/t07728/a07/"
-   },
-   {
-    "film": "復仇者聯盟：末日崛起",
-    "date": "2026-12-30",
-    "times": [
-     "10:00",
-     "10:30",
-     "11:00",
-     "11:30",
-     "12:00",
-     "12:30",
-     "12:50",
-     "13:20",
-     "13:50",
-     "14:20",
-     "14:50",
-     "15:20",
-     "15:40",
-     "16:10",
-     "16:40",
-     "17:10",
-     "17:40",
-     "18:10",
-     "18:30",
-     "19:00",
-     "19:30",
-     "20:00",
-     "20:30",
-     "21:00",
-     "21:20",
-     "21:50",
-     "22:20",
-     "22:50",
-     "23:20",
-     "23:50"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261230/"
-   },
-   {
-    "film": "沙丘：第三部",
-    "date": "2026-12-30",
-    "times": [
-     "11:00",
-     "12:30",
-     "13:50",
-     "15:20",
-     "16:40",
-     "18:10",
-     "19:30",
-     "21:00",
-     "22:20",
-     "23:50"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261230/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-30",
-    "times": [
-     "10:10",
-     "14:55",
-     "19:40"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261230/"
-   },
-   {
-    "film": "神隱少女",
-    "date": "2026-12-30",
-    "times": [
-     "10:10",
-     "18:30"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261230/"
-   },
-   {
-    "film": "暴戾夜2",
-    "date": "2026-12-30",
-    "times": [
-     "23:10"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261230/"
-   },
-   {
-    "film": "毒境突圍",
-    "date": "2026-12-30",
-    "times": [
-     "13:20"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07728/a07/20261230/"
    }
   ],
   "IN89P2": [
    {
     "film": "沙丘：第三部",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "times": [
      "10:30",
      "13:20",
@@ -208,103 +95,6 @@
    },
    {
     "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-29",
-    "times": [
-     "13:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "神隱少女",
-    "date": "2026-12-29",
-    "times": [
-     "10:40"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "毒境突圍",
-    "date": "2026-12-29",
-    "times": [
-     "10:30",
-     "18:10"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "就是柳柳的他",
-    "date": "2026-12-29",
-    "times": [
-     "19:20"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "袒裎相見",
-    "date": "2026-12-29",
-    "times": [
-     "16:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
-   },
-   {
-    "film": "復仇者聯盟：末日崛起",
-    "date": "2026-12-30",
-    "times": [
-     "10:30",
-     "12:00",
-     "13:20",
-     "14:50",
-     "16:10",
-     "17:40",
-     "19:00",
-     "20:30",
-     "21:50"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261230/"
-   },
-   {
-    "film": "沙丘：第三部",
-    "date": "2026-12-30",
-    "times": [
-     "10:30",
-     "13:20",
-     "16:10",
-     "19:00",
-     "21:50"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261230/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
     "date": "2026-12-30",
     "times": [
      "13:00"
@@ -313,7 +103,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "毒境突圍",
@@ -326,7 +116,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "我就是洛基",
@@ -338,7 +128,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "就是柳柳的他",
@@ -350,7 +140,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "與達賴喇嘛談心：尋找幸福的智慧",
@@ -362,7 +152,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    },
    {
     "film": "袒裎相見",
@@ -374,154 +164,12 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07702/a07/"
    }
   ],
   "VIESHOW": [
    {
     "film": "沙丘：第三部",
-    "date": "2026-12-29",
-    "times": [
-     "09:30",
-     "11:25",
-     "12:25",
-     "14:20",
-     "17:15",
-     "18:15",
-     "20:10",
-     "23:05"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-29",
-    "times": [
-     "00:05",
-     "15:15",
-     "21:05"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "袒裎相見",
-    "date": "2026-12-29",
-    "times": [
-     "11:25"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "沙丘：第三部",
-    "date": "2026-12-29",
-    "times": [
-     "01:05",
-     "10:30",
-     "13:25",
-     "16:20",
-     "19:15",
-     "22:10"
-    ],
-    "format": "IMAX",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "沙丘：第三部",
-    "date": "2026-12-29",
-    "times": [
-     "17:45"
-    ],
-    "format": "4DX",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "沙丘：第三部",
-    "date": "2026-12-29",
-    "times": [
-     "11:20",
-     "14:30",
-     "17:40",
-     "20:50"
-    ],
-    "format": "Gold Class",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
-   },
-   {
-    "film": "復仇者聯盟：末日崛起",
-    "date": "2026-12-30",
-    "times": [
-     "00:15",
-     "00:40",
-     "01:00",
-     "09:20",
-     "09:40",
-     "10:05",
-     "10:25",
-     "10:45",
-     "11:10",
-     "11:30",
-     "12:15",
-     "12:35",
-     "13:00",
-     "13:20",
-     "13:40",
-     "14:05",
-     "14:25",
-     "14:40",
-     "15:10",
-     "15:30",
-     "15:55",
-     "16:15",
-     "16:35",
-     "17:00",
-     "17:20",
-     "17:30",
-     "18:05",
-     "18:25",
-     "18:50",
-     "19:10",
-     "19:30",
-     "19:55",
-     "20:15",
-     "20:20",
-     "21:00",
-     "21:20",
-     "21:45",
-     "22:05",
-     "22:25",
-     "22:50",
-     "23:10",
-     "23:55"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
-   },
-   {
-    "film": "沙丘：第三部",
     "date": "2026-12-30",
     "times": [
      "09:30",
@@ -536,7 +184,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -550,7 +198,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "歡迎光臨魔法秘境",
@@ -562,7 +210,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "袒裎相見",
@@ -574,7 +222,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "沙丘：第三部",
@@ -591,23 +239,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
-   },
-   {
-    "film": "復仇者聯盟：末日崛起",
-    "date": "2026-12-30",
-    "times": [
-     "09:00",
-     "11:55",
-     "14:50",
-     "20:40",
-     "23:35"
-    ],
-    "format": "4DX · 3D",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "沙丘：第三部",
@@ -619,35 +251,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
-   },
-   {
-    "film": "復仇者聯盟：末日崛起",
-    "date": "2026-12-30",
-    "times": [
-     "00:00",
-     "10:00",
-     "13:10",
-     "16:20",
-     "22:40"
-    ],
-    "format": "Gold Class",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
-   },
-   {
-    "film": "復仇者聯盟：末日崛起",
-    "date": "2026-12-30",
-    "times": [
-     "19:30"
-    ],
-    "format": "Gold Class · 3D",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    },
    {
     "film": "沙丘：第三部",
@@ -662,126 +266,10 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07703/a07/"
    }
   ],
   "DREAM": [
-   {
-    "film": "沙丘：第三部",
-    "date": "2026-12-29",
-    "times": [
-     "10:00",
-     "10:20",
-     "11:30",
-     "12:50",
-     "13:10",
-     "14:20",
-     "15:40",
-     "16:00",
-     "17:10",
-     "19:00",
-     "19:30",
-     "20:00",
-     "21:50",
-     "22:50"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "飢餓遊戲：黎明收割",
-    "date": "2026-12-29",
-    "times": [
-     "12:30",
-     "22:40"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "神隱少女",
-    "date": "2026-12-29",
-    "times": [
-     "10:00",
-     "18:10"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "袒裎相見",
-    "date": "2026-12-29",
-    "times": [
-     "12:30"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
-   },
-   {
-    "film": "復仇者聯盟：末日崛起",
-    "date": "2026-12-30",
-    "times": [
-     "10:20",
-     "11:00",
-     "11:20",
-     "11:40",
-     "12:00",
-     "13:10",
-     "13:50",
-     "14:10",
-     "14:30",
-     "14:50",
-     "15:10",
-     "16:00",
-     "16:40",
-     "17:00",
-     "17:20",
-     "17:40",
-     "18:50",
-     "19:30",
-     "19:50",
-     "20:10",
-     "20:30",
-     "21:40",
-     "22:00",
-     "22:20",
-     "22:40",
-     "23:00"
-    ],
-    "format": "",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261230/"
-   },
-   {
-    "film": "復仇者聯盟：末日崛起",
-    "date": "2026-12-30",
-    "times": [
-     "10:00",
-     "12:50",
-     "15:40",
-     "18:30",
-     "21:20"
-    ],
-    "format": "ScreenX",
-    "srcs": [
-     "atmovies"
-    ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261230/"
-   },
    {
     "film": "沙丘：第三部",
     "date": "2026-12-30",
@@ -807,7 +295,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "飢餓遊戲：黎明收割",
@@ -820,7 +308,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "神隱少女",
@@ -833,7 +321,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    },
    {
     "film": "袒裎相見",
@@ -845,7 +333,7 @@
     "srcs": [
      "atmovies"
     ],
-    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/20261230/"
+    "source": "https://www.atmovies.com.tw/showtime/t07707/a07/"
    }
   ]
  },
